@@ -43,7 +43,7 @@
     "cropperjs": "^1.6.1",
     "foundation-sites": "5.5.3",
     "highcharts": "^9.2.2",
-    "jquery": "2.2.4",
+    "jquery": "4.0.0",
     "jquery-cropper": "^1.0.2",
     "jquery-ui": "1.14.1",
     "jsvectormap": "^1.7.0",
